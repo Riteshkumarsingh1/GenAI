@@ -1,1 +1,174 @@
+# 🚀 GenAI Learning Journey
 
+This repository contains my **Generative AI learning journey**, following the concepts and projects taught through the **CampusX GenAI curriculum**.
+
+I am building this repository step-by-step to understand Generative AI concepts practically and prepare for **Data Science / Data Analytics / AI-related placements**.
+
+---
+
+## 📚 What I'm Learning
+
+### 1. 🤖 Large Language Models (LLMs)
+
+- Introduction to LLMs
+- LLM APIs
+- Chat Models
+- Model Parameters
+- Temperature
+- Max Completion Tokens
+- Model Invocation
+
+---
+
+### 2. 🦜 LangChain
+
+Learning how to build applications using LLMs with LangChain.
+
+Topics covered:
+
+- Models
+- Prompts
+- Prompt Templates
+- Few-Shot Prompting
+- Chains
+- Agents
+- Memory
+- Indexes
+- Chat Models
+
+---
+
+### 3. 📝 Prompt Engineering
+
+Topics:
+
+- Basic Prompting
+- Prompt Templates
+- Few-Shot Prompting
+- Role-based prompting
+- Context and Constraints
+- Output Formatting
+- Prompt optimization
+
+---
+
+### 4. ⛓️ Chains
+
+Understanding how multiple operations can be connected together.
+
+Topics:
+
+- Basic Chains
+- Sequential Chains
+- Prompt + Model combinations
+- LCEL
+- Runnable concepts
+
+---
+
+### 5. 🧠 Agents
+
+Learning how LLMs can decide which tools/actions to use.
+
+Topics:
+
+- Agents
+- Tools
+- Agent workflow
+- ReAct
+- Tool calling
+- Agent-based applications
+
+---
+
+### 6. 📖 RAG (Retrieval-Augmented Generation)
+
+Learning how to build applications that allow LLMs to answer questions using external/private data.
+
+Topics:
+
+- Document Loading
+- Text Splitting
+- Chunking
+- Embeddings
+- Vector Databases
+- Similarity Search
+- Retrieval
+- Context Injection
+- RAG Pipeline
+
+Basic flow:
+
+`Documents → Chunking → Embeddings → Vector Database → Retrieval → LLM → Answer`
+
+---
+
+### 7. 🔢 Embeddings & Vector Databases
+
+Learning:
+
+- Text Embeddings
+- Semantic Similarity
+- Cosine Similarity
+- Vector Search
+- FAISS
+- Chroma
+- Document Retrieval
+
+---
+
+### 8. 🔥 Groq API
+
+Using Groq for fast LLM inference.
+
+Currently practicing with:
+
+- `ChatGroq`
+- Groq API
+- `openai/gpt-oss-120b`
+- LangChain integration
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- LangChain
+- LangChain-Groq
+- Groq API
+- OpenAI-compatible LLM APIs
+- Hugging Face
+- Vector Databases
+- FAISS
+- Chroma
+- Jupyter Notebook
+- VS Code
+- Git & GitHub
+
+---
+
+## 📂 Repository Structure
+
+```text
+GenAI/
+│
+├── 1.LLMs/
+│   └── llmDemo.py
+│
+├── 2.ChatModels/
+│   └── chat@groq.py
+│
+├── 3.EmbeddedModels/
+│
+├── langchain components/
+│   ├── agents.py
+│   ├── chain.py
+│   ├── indexes.py
+│   ├── memory.py
+│   ├── models.py
+│   └── prompts.py
+│
+├── requirements.txt
+├── test.py
+├── .gitignore
+└── README.md
